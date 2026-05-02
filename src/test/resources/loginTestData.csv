@@ -1,0 +1,5 @@
+admin,12345
+guest,guest123
+test_user,any_pass
+user@example.com,password
+locked,secret
